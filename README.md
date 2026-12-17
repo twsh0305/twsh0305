@@ -12,7 +12,9 @@
 - ⭐ 你可能会喜欢 [WordPress文章盲水印版权保护](https://github.com/twsh0305/text_watermarking)
 - 如果喜欢我的项目，欢迎向我打赏 [王先生笔记打赏](https://wxsnote.cn/zanzhu)
 
+- 支付宝
 <img align="right" alt="GIF" src="https://raw.githubusercontent.com/twsh0305/twsh0305/master/pic/alipay-qr.png" />
+
 
 ### 🛠 技术栈 | Tech Stack
 
