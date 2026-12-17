@@ -10,7 +10,9 @@
 - 🌱 目前在中国河北工作。
 - 💬 可以问我关于PHP和我的项目 [2031301686@qq.com](mailto:2031301686@qq.com)
 - ⭐ 你可能会喜欢 [WordPress文章盲水印版权保护](https://github.com/twsh0305/text_watermarking)
-- 如果喜欢我的项目，欢迎通过爱发电向我打赏 [我的爱发电](https://ifdian.net/a/twsh0305)
+- 如果喜欢我的项目，欢迎向我打赏 [王先生笔记打赏](https://wxsnote.cn/zanzhu)
+
+<img align="right" alt="GIF" src="https://raw.githubusercontent.com/twsh0305/twsh0305/master/pic/alipay-qr.png" />
 
 ### 🛠 技术栈 | Tech Stack
 
@@ -37,7 +39,7 @@
 - [王先生笔记](https://wxsnote.cn)
 - [哔哩哔哩](https://space.bilibili.com/108377799)
 - [知乎](https://www.zhihu.com/people/tian-wu-shen-hua)
-- [我的爱发电](https://ifdian.net/a/twsh0305)
+- [爱发电](https://ifdian.net/a/twsh0305)
 
 > ***我喜欢交朋友，所以如果你想打个招呼我会很高兴再见到你！😊***
 
