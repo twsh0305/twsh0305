@@ -11,10 +11,7 @@
 - 💬 可以问我关于PHP和我的项目 [2031301686@qq.com](mailto:2031301686@qq.com)
 - ⭐ 你可能会喜欢 [WordPress文章盲水印版权保护](https://github.com/twsh0305/text_watermarking)
 - 如果喜欢我的项目，欢迎向我打赏 [王先生笔记打赏](https://wxsnote.cn/zanzhu)
-- 支付宝
-<img align="right" alt="alipayqr" src="https://raw.githubusercontent.com/twsh0305/twsh0305/master/pic/alipay-qr.png" />
 
-  
 ### 🛠 技术栈 | Tech Stack
 
 - 💻 &#160; 
@@ -57,3 +54,6 @@
 
 - [彩虹聚合DNS管理系统管理域名解析自动SSL](https://wxsnote.cn/7490.html) · 2026-03-28
 <!-- BLOG-POST-LIST:END -->
+
+支付宝打赏：
+<img align="right" alt="alipayqr" src="https://raw.githubusercontent.com/twsh0305/twsh0305/master/pic/alipay-qr.png" />
